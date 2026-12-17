@@ -2,6 +2,10 @@
 
 A native macOS app for backing up and restoring Raspberry Pi SD cards. Available in English and Slovak.
 
+| Home screen | SD card selection and partition layout |
+|:---:|:---:|
+| ![Backup, restore, format and image preview options](docs/screenshots/home.png) | ![Selected SD card showing boot and Linux partitions](docs/screenshots/sd-card.png) |
+
 - Back up an entire SD card to an `.img` or compressed `.img.gz` file with optional SHA-256 verification.
 - Preview partitions and check an image before restoring it to a card.
 - Format a card as FAT32, run diagnostics, and review transfer speeds and history.
